@@ -1,8 +1,8 @@
-# Unity Game Systems Starter Kit
+# Unreal Engine Game Systems Starter Kit
 
-A beginner-friendly, open-source starter kit for building 2D and top-down games in Unity.
+A beginner-friendly, open-source starter kit for building games in Unreal Engine.
 
-The goal is simple: give new game developers clean, reusable systems they can understand, fork, and build on — instead of starting every project from an empty scene.
+The goal is simple: give new game developers clean, reusable systems they can understand, fork, and build on — instead of starting every project from an empty level.
 
 Documentation will be clear and step-by-step, so a beginner can understand not just what each system does, but why it is built that way.
 
@@ -36,17 +36,17 @@ Documentation will be clear and step-by-step, so a beginner can understand not j
 - [ ] Menus and settings
 - [ ] Sound manager
 - [ ] Step-by-step setup guides
-- [ ] Example scene and screenshots
+- [ ] Example level and screenshots
 
 ## Who this is for
 
-- Students and beginners learning Unity and C#
+- Students and beginners learning Unreal Engine
 - Indie developers who want a clean base for a first game
 
 ## Tech
 
-- Unity 6 LTS
-- C#
+- Unreal Engine 5
+- C++ and Blueprints
 
 ## Contributing
 
