@@ -4,7 +4,7 @@ A beginner-friendly, open-source starter kit for building 2D and top-down games 
 
 The goal is simple: give new game developers clean, reusable systems they can understand, fork, and build on — instead of starting every project from an empty scene.
 
-Documentation will be written in English with Arabic explanations, because clear beginner game-development resources in Arabic are still hard to find.
+Documentation will be clear and step-by-step, so a beginner can understand not just what each system does, but why it is built that way.
 
 ## Planned systems
 
@@ -35,14 +35,13 @@ Documentation will be written in English with Arabic explanations, because clear
 ### v0.3 — Polish and docs
 - [ ] Menus and settings
 - [ ] Sound manager
-- [ ] English + Arabic setup guides
+- [ ] Step-by-step setup guides
 - [ ] Example scene and screenshots
 
 ## Who this is for
 
 - Students and beginners learning Unity and C#
 - Indie developers who want a clean base for a first game
-- Arabic-speaking developers who want explanations in their language
 
 ## Tech
 
