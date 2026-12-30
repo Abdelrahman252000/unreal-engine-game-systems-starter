@@ -1,7 +1,7 @@
 # Roadmap
 
 ## Now
-- Set up the Unity project structure
+- Set up the Unreal Engine project structure
 - Player movement + camera
 - Health / damage
 - Enemy chase AI + wave spawner
@@ -15,6 +15,6 @@
 
 ## Later
 - Dialogue system
-- Arabic + English tutorials for every system
+- Tutorials for every system
 - Example game built on the kit
 - Community contributions and showcase
