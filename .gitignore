@@ -1,27 +1,38 @@
-# Unity generated folders
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-[Uu]ser[Ss]ettings/
-[Mm]emoryCaptures/
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
 
 # IDE files
 .vs/
 .idea/
-*.csproj
 *.sln
+*.suo
 *.user
-*.pidb
-*.booproj
-*.svd
-*.pdb
-*.mdb
-*.opendb
+*.opensdf
+*.sdf
 *.VC.db
+*.VC.opendb
 
 # OS files
 .DS_Store
 Thumbs.db
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
